@@ -1,20 +1,39 @@
 # Whyse
 
-**Build with AI. Own it.**
+**Your senior colleague for building with AI.**
+
+It guides you when you're unsure, builds to your specs when you're sure, and shows you what it chose, so the project stays yours.
 
 <img src="assets/whyse.gif" width="100%" alt="AI stacks the blocks of a project while its owner is left in the dark. Whyse lights up three blocks the AI chose. The owner gets help with one, gives specs for the second, challenges the third, and the whole project becomes theirs.">
 
-When AI builds your project, it's easy to end up in the dark. It works, but you don't know what was decided or why.
+AI agents can build a lot while you watch, and it's easy to end up in the dark. It works, but you don't know what was decided or why.
 
-Whyse is a skill for Claude Code that keeps you in the picture. It helps you set up the project, shows you what the AI chose for you, and lets you challenge and change it, so you finish with something that is really yours. Say it like "wise".
+Whyse is a skill for AI coding agents. Use it if you build with AI and want to learn while you do it, keep up with what the agent is doing, and be able to explain the result. Say it like "wise".
 
 ## Start
 
 ```
-git clone https://github.com/fammad/whyse ~/.claude/skills/whyse
+npx skills add fammad/whyse
 ```
 
-Open any project in Claude Code and type `/whyse`. You can type your answers or dictate them, in any language.
+This asks which of your AI tools to install it for. Then open a project and type `/whyse`, or `$whyse` in Codex. You can type your answers or dictate them, in any language.
+
+Whyse is plain text in the open [Agent Skills](https://agentskills.io) format, which Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and others can read. It's new and hasn't been tried in most of them yet, so please open an issue if something doesn't work in yours.
+
+<details>
+<summary>Install without npx</summary>
+
+Clone it into your tool's skills folder:
+
+```
+git clone https://github.com/fammad/whyse ~/.claude/skills/whyse    # Claude Code
+git clone https://github.com/fammad/whyse ~/.agents/skills/whyse    # Codex
+git clone https://github.com/fammad/whyse ~/.cursor/skills/whyse    # Cursor
+git clone https://github.com/fammad/whyse ~/.gemini/skills/whyse    # Gemini CLI
+git clone https://github.com/fammad/whyse ~/.copilot/skills/whyse   # GitHub Copilot
+```
+
+</details>
 
 ## How it works
 
@@ -55,7 +74,7 @@ AI often sounds sure when it shouldn't be. So with each important choice, Whyse 
 
 While you work, everything is in `WHYSE.md` in your project folder: tasks, decisions, choices made by AI, and what you learned. At the end you can add `WHYSE-REPORT.md`, a page you can share or attach to your work. You can read, edit or delete both.
 
-Whyse keeps no profile of you and saves nothing anywhere else. You pick which decisions and lessons to save, and they move to a new project only when you ask with `/whyse from`. Two things are outside its control: Claude Code has its own memory settings, and your conversation is processed by Anthropic like any other session.
+Whyse keeps no profile of you and saves nothing anywhere else. You pick which decisions and lessons to save, and they move to a new project only when you ask with `/whyse from`. Two things are outside its control: your AI tool may have its own memory, and your conversation goes to the company behind the model you use, as in any other session.
 
 ## Why I made it
 
@@ -73,6 +92,6 @@ Whyse borrows ideas from these and puts ownership in the middle: one list of wha
 
 ## Limits
 
-The AI can be wrong, about the work and about your reasons, so argue with it. It can't see your hardware or your screen unless you show it. For a team, put the folder in the project as `.claude/skills/whyse`.
+The AI can be wrong, about the work and about your reasons, so argue with it. It can't see your hardware or your screen unless you show it. For a team, install it inside the project, so everyone gets the same version.
 
 Made by Fuad Mammadov. MIT licence.

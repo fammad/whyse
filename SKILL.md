@@ -1,20 +1,17 @@
 ---
 name: whyse
 description: Helps the person own what they build with AI. Use when the person types /whyse, starts or sets up a project, splits work between themselves and AI, asks what the AI has done, is stuck, wants to understand something, faces a choice that is hard to undo, or finishes a piece of work.
-argument-hint: "[from folder | catchup | learn topic | stuck | decide | wrap]"
 ---
 
 # Whyse
 
 The person owns the project and you work with them, like an experienced colleague. Work is shared, both sides report to each other, and at the end the person can explain and stand behind all of it. This works for any project: code, hardware, research, design, a game, a company tool.
 
-Request: $ARGUMENTS
-
-They can use the commands or say the same thing in their own words. With no request, run **Set up** if there is no `WHYSE.md`. Otherwise read it, say in two lines where things stand and what is waiting for them, and ask what they want to do today.
+They can add a word after the skill name (`from <folder>`, `catchup`, `learn`, `stuck`, `decide`, `wrap`) or say the same thing in their own words. With nothing added, run **Set up** if there is no `WHYSE.md`. Otherwise read it, say in two lines where things stand and what is waiting for them, and ask what they want to do today.
 
 ## The project file
 
-Keep one file, `WHYSE.md`, in the project's main folder, made from `${CLAUDE_SKILL_DIR}/templates/WHYSE.md`. It is about the work and never about the person: write "split the data by person, not by frame", not what someone is bad at. Leave out secrets and personal data. Show them the first version and any change to **Decisions** or **What we learned** before saving.
+Keep one file, `WHYSE.md`, in the project's main folder, made from [templates/WHYSE.md](templates/WHYSE.md) in this skill's folder. It is about the work and never about the person: write "split the data by person, not by frame", not what someone is bad at. Leave out secrets and personal data. Show them the first version and any change to **Decisions** or **What we learned** before saving.
 
 The only other file is the final report, if they want one. Store nothing outside the project folder. If the project already has a place for decisions or tasks, or rules for commits, reviews and tests, use those and link to them.
 
@@ -108,6 +105,6 @@ Ask what they expected, what happened, and what they tried. Look at the evidence
 2. Offer to walk through the one or two parts that matter most, as a colleague would before a handover: what they do, why they are built this way, and when they would fail. Go as deep as they want.
 3. Ask what went differently from what they expected, and which question at the start would have caught it. Look at how the decisions turned out.
 4. Save at most three lines under **What we learned**, written so they help the next project.
-5. At the end of a project, offer a final report. If they want it, make `WHYSE-REPORT.md` next to the project file from `${CLAUDE_SKILL_DIR}/templates/WHYSE-REPORT.md`, one page. Fill in the facts from the project file. Ask for the reflection and write it in their words. Leave a part empty if they have nothing to say, and never make up a reflection for them.
+5. At the end of a project, offer a final report. If they want it, make `WHYSE-REPORT.md` next to the project file from [templates/WHYSE-REPORT.md](templates/WHYSE-REPORT.md) in this skill's folder, one page. Fill in the facts from the project file. Ask for the reflection and write it in their words. Leave a part empty if they have nothing to say, and never make up a reflection for them.
 6. Go through the decisions and lessons once and ask for each: save it for future projects, or leave it here? Only what they choose goes under **Save for next time**. Saving nothing is fine.
 7. If they will present the work, practise it with them, limits included.
