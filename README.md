@@ -1,10 +1,10 @@
+<img src="assets/whyse.gif" width="100%" alt="AI stacks the blocks of a project while its owner is left in the dark. Whyse opens it up and shows three choices the AI made. The owner gets help choosing where the model runs, gives specs for the framework, and challenges how the data was split. AI keeps building meanwhile, and the whole project becomes theirs.">
+
 # Whyse
 
 **Agentic coding, without being left in the dark.**
 
 Whyse works like a senior colleague next to your AI agent. It guides you when you're unsure, builds to your specs when you're sure, and shows you what was chosen, so you learn while it builds and stay the owner.
-
-<img src="assets/whyse.gif" width="100%" alt="AI stacks the blocks of a project while its owner is left in the dark. Whyse opens it up and shows three choices the AI made. The owner gets help choosing where the model runs, gives specs for the framework, and challenges how the data was split. AI keeps building meanwhile, and the whole project becomes theirs.">
 
 AI agents can build a lot while you watch, and it's easy to end up in the dark. It works, but you don't know what was decided or why.
 
