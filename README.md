@@ -1,10 +1,10 @@
 # Whyse
 
-**Your senior colleague for building with AI.**
+**Agentic coding, without being left in the dark.**
 
-It guides you when you're unsure, builds to your specs when you're sure, and shows you what it chose, so the project stays yours.
+Whyse works like a senior colleague next to your AI agent. It guides you when you're unsure, builds to your specs when you're sure, and shows you what was chosen, so you learn while it builds and stay the owner.
 
-<img src="assets/whyse.gif" width="100%" alt="AI stacks the blocks of a project while its owner is left in the dark. Whyse lights up three blocks the AI chose. The owner gets help with one, gives specs for the second, challenges the third, and the whole project becomes theirs.">
+<img src="assets/whyse.gif" width="100%" alt="AI stacks the blocks of a project while its owner is left in the dark. Whyse opens it up and shows three choices the AI made. The owner gets help choosing where the model runs, gives specs for the framework, and challenges how the data was split. AI keeps building meanwhile, and the whole project becomes theirs.">
 
 AI agents can build a lot while you watch, and it's easy to end up in the dark. It works, but you don't know what was decided or why.
 
@@ -39,7 +39,7 @@ git clone https://github.com/fammad/whyse ~/.copilot/skills/whyse   # GitHub Cop
 
 1. **Set up.** Whyse asks what you want to make, how you would do it, whether there is hardware, and which tools you've chosen. If you haven't chosen, it helps you compare.
 2. **Split the work.** Each task goes to you, to AI, or to both of you together. You decide.
-3. **Build.** The AI stops before choices that are hard to undo and lists the others for you. You tell it what you did and saw.
+3. **Build.** You make the choices that shape the project, such as the framework, the architecture, the data pipeline and how you evaluate it. The AI handles the small ones and lists what matters. While you think, it carries on with work that doesn't depend on your answer. How much runs in parallel depends on your AI tool.
 4. **Catch up.** You get a short report: what is done, how it works, what was chosen for you, and what is still unsure.
 5. **Finish.** You go through what is left. If you want, you get a one-page final report with your own reflection, and you choose what to save for future projects.
 
